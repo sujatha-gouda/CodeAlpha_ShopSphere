@@ -1,0 +1,10 @@
+node_modules/
+db/store.db
+db/store.db-journal
+db/store.db-wal
+db/store.db-shm
+db/test.db
+db/test.db-journal
+db/test.db-wal
+db/test.db-shm
+.env

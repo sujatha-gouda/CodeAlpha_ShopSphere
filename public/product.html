@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Product Details — ShopSphere</title>
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+<nav><a class="brand" href="/index.html">ShopSphere</a><div class="global-search"><i class="fa-solid fa-magnifying-glass"></i><input class="global-search-input" type="search" placeholder="Search ShopSphere" aria-label="Search products"><button class="global-search-btn" type="button">Search</button></div><div class="links" id="nav-links"></div></nav>
+<main class="container product-page"><div class="product-topline"><a href="/index.html#products" class="text-link">← Back to shopping</a><span>Secure checkout · Easy returns · Customer support</span></div>
+  <div id="product-detail"></div>
+  <section class="reviews-section">
+    <div class="section-title"><h2>Customer Reviews</h2><p>Real experiences, ratings and customer photos.</p></div>
+    <div id="review-summary"></div>
+    <div id="review-form-wrap"></div>
+    <div id="review-list"></div>
+  </section>
+  <section class="discovery-section"><div class="section-title"><h2>Customers Also Viewed</h2><p>Similar products selected for you.</p></div><div id="related-grid" class="product-grid compact-grid"></div></section>
+  <section class="discovery-section"><div class="section-title"><h2>Frequently Bought Together</h2><p>Complete your setup.</p></div><div id="bundle-grid" class="product-grid compact-grid"></div></section>
+  <section class="qa-section"><div class="section-title"><h2>Product Q&amp;A</h2><p>Ask a question and get help from the ShopSphere team.</p></div><div id="qa-form-wrap"></div><div id="qa-list"></div></section>
+</main>
+<div id="toast"></div>
+<script src="/js/nav.js"></script>
+<script src="/js/ui.js"></script>
+<script src="/js/product.js"></script>
+</body>
+</html>
